@@ -1,0 +1,34 @@
+field_name,layer,data_type,description
+record_id,Provenance,string,Unique identifier: <source_sheet>__row<excel_row>__<device_category>
+source_sheet,Provenance,string,Original worksheet name in data_original/USDA _Dataset_Raw.xlsx
+content_area,Normalized,string,"Clean business name for content area (e.g., Grants and Loans)"
+scope_status,Scope,string,'scoped' for the 6 core pages; 'supplementary' for Disaster Resources Page
+source_excel_row,Provenance,integer,1-based row number in the raw Excel worksheet (Row 9 = grand total; >=10 = detail)
+page_title,Dimension,string,Original GA4 HTML page title string
+month,Dimension,integer,Original calendar month (1-12) without fabricated year
+day,Dimension,integer,Original calendar day of month (1-31)
+inferred_year,Derived Date,integer/null,2025 or 2026 where uniquely determined by 20250908-20260908 window; null for Sept 8
+iso_date,Derived Date,string/null,Validated YYYY-MM-DD date when unambiguous and valid; null otherwise
+is_ambiguous_date,Quality Flag,boolean,True when Month=9 and Day=8 (touches both 2025-09-08 and 2026-09-08)
+is_2026_confirmed,Derived Date,boolean,True only when inferred_year == 2026 and date is unambiguous
+country,Dimension,string,GA4 country dimension reported for the aggregate cell
+page_path_raw,Dimension,string,Original Page path + query string from raw workbook
+device_category,Dimension,string,"Device block mapped dynamically from Row 7 (desktop, mobile, tablet, smart tv)"
+active_users,Metric (Non-Additive),float,GA4 Active users within cell; CANNOT be summed across dates/pages/countries
+total_users,Metric (Non-Additive),float,GA4 Total users within cell; CANNOT be summed across dates/pages/countries
+returning_users,Metric (Non-Additive),float,GA4 Returning users within cell; CANNOT be summed across groups
+sessions,Metric (Page-Associated),float,"GA4 Sessions in cell; additive within a single page-device slice, not deduplicated across pages"
+engaged_sessions,Metric,float,"GA4 Engaged sessions (>10s, >=2 views, or >=1 key event)"
+views_per_session,Metric (Ratio),float,GA4 reported views per session
+average_session_duration,Metric (Duration),float,GA4 reported average session duration in seconds (NOT time on page)
+reported_bounce_rate,Metric (Ratio),float,GA4 reported bounce rate (1 - engagement rate)
+derived_engagement_rate,Derived Metric,float,engaged_sessions / sessions when sessions > 0; NaN when sessions == 0
+derived_bounce_rate,Derived Metric,float,1 - derived_engagement_rate when defined; NaN otherwise
+event_count,Metric (Additive),float,GA4 total events recorded for the cell
+exits,Metric (Additive),float,GA4 total session exits on the page
+is_malformed_title,Quality Flag,boolean,"True for blank, replacement-char corrupted, or Access Denied page titles"
+is_zero_activity,Quality Flag,boolean,"True when sessions, engaged_sessions, event_count, and exits are all 0"
+has_missing_metric,Quality Flag,boolean,True when any core metric is missing/unparseable in the raw cell
+is_engaged_gt_sessions,Quality Flag,boolean,True when engaged_sessions > sessions (anomalous GA4 cardinality rounding)
+has_device_total_mismatch,Quality Flag,boolean,True when sum of device sessions on the row differs from row-level Totals sessions
+is_duplicate_dim_tuple,Quality Flag,boolean,"True when multiple detail rows share (source_sheet, month, day, country, page_path_raw)"

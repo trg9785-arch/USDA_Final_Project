@@ -1,0 +1,106 @@
+{
+  "source_file": "data_original\\USDA _Dataset_Raw.xlsx",
+  "source_size_bytes": 5444361,
+  "pre_read_sha256": "9BA438F75829A88D4C2AF8E06626AE95BCA3904C21AA2DB6A5A565E1E15475D4",
+  "post_read_sha256": "9BA438F75829A88D4C2AF8E06626AE95BCA3904C21AA2DB6A5A565E1E15475D4",
+  "hash_verified_unchanged": true,
+  "total_device_detail_rows": 111140,
+  "total_reported_row_totals": 30014,
+  "total_grand_total_rows": 31,
+  "scoped_device_detail_rows": 109538,
+  "supplementary_device_detail_rows": 1602,
+  "ambiguous_sept8_detail_rows": 386,
+  "zero_activity_detail_rows": 74510,
+  "malformed_title_detail_rows": 316,
+  "engaged_gt_sessions_rows": 0,
+  "duplicate_dim_tuple_row_totals": 261,
+  "sheets": [
+    {
+      "source_sheet": "Homepage",
+      "content_area": "Homepage",
+      "scope_status": "scoped",
+      "detail_rows": 15646,
+      "device_blocks": [
+        "desktop",
+        "mobile",
+        "tablet",
+        "smart tv"
+      ],
+      "row_device_vs_totals_mismatches": 1061
+    },
+    {
+      "source_sheet": "Radio Page",
+      "content_area": "Radio",
+      "scope_status": "scoped",
+      "detail_rows": 8016,
+      "device_blocks": [
+        "desktop",
+        "mobile",
+        "tablet"
+      ],
+      "row_device_vs_totals_mismatches": 38
+    },
+    {
+      "source_sheet": "Press Release Page",
+      "content_area": "Press Releases",
+      "scope_status": "scoped",
+      "detail_rows": 4491,
+      "device_blocks": [
+        "desktop",
+        "mobile",
+        "tablet",
+        "smart tv"
+      ],
+      "row_device_vs_totals_mismatches": 239
+    },
+    {
+      "source_sheet": "Product of USA Page",
+      "content_area": "Product of USA",
+      "scope_status": "scoped",
+      "detail_rows": 283,
+      "device_blocks": [
+        "desktop",
+        "mobile",
+        "tablet"
+      ],
+      "row_device_vs_totals_mismatches": 24
+    },
+    {
+      "source_sheet": "Grants and Loans Page",
+      "content_area": "Grants and Loans",
+      "scope_status": "scoped",
+      "detail_rows": 961,
+      "device_blocks": [
+        "mobile",
+        "desktop",
+        "tablet",
+        "smart tv"
+      ],
+      "row_device_vs_totals_mismatches": 108
+    },
+    {
+      "source_sheet": "Veterans",
+      "content_area": "Veterans",
+      "scope_status": "scoped",
+      "detail_rows": 83,
+      "device_blocks": [
+        "mobile",
+        "desktop",
+        "tablet"
+      ],
+      "row_device_vs_totals_mismatches": 12
+    },
+    {
+      "source_sheet": "Disaster Resources Page",
+      "content_area": "Disaster Resources",
+      "scope_status": "supplementary",
+      "detail_rows": 534,
+      "device_blocks": [
+        "mobile",
+        "desktop",
+        "tablet"
+      ],
+      "row_device_vs_totals_mismatches": 54
+    }
+  ]
+}
