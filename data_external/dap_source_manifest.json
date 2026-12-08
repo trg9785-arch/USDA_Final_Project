@@ -1,0 +1,958 @@
+{
+  "retrieved_utc": "2026-12-07T04:11:25.426918+00:00",
+  "agency_slug": "agriculture",
+  "source_portal": "https://analytics.usa.gov/agriculture",
+  "api_documentation": "https://open.gsa.gov/api/dap/",
+  "discovered_html_links": [
+    "https://analytics.usa.gov/data/agriculture/all-pages-realtime.csv",
+    "https://analytics.usa.gov/data/agriculture/all-pages-realtime.json",
+    "https://analytics.usa.gov/data/agriculture/browsers-90-days.csv",
+    "https://analytics.usa.gov/data/agriculture/browsers-90-days.json",
+    "https://analytics.usa.gov/data/agriculture/browsers.csv",
+    "https://analytics.usa.gov/data/agriculture/browsers.json",
+    "https://analytics.usa.gov/data/agriculture/daily-sessions-30-days.csv",
+    "https://analytics.usa.gov/data/agriculture/daily-sessions-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/device-model.csv",
+    "https://analytics.usa.gov/data/agriculture/device-model.json",
+    "https://analytics.usa.gov/data/agriculture/devices-90-days.csv",
+    "https://analytics.usa.gov/data/agriculture/devices-90-days.json",
+    "https://analytics.usa.gov/data/agriculture/devices.csv",
+    "https://analytics.usa.gov/data/agriculture/devices.json",
+    "https://analytics.usa.gov/data/agriculture/engagement-duration-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/engagement-rate-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/languages-90-days.csv",
+    "https://analytics.usa.gov/data/agriculture/languages-90-days.json",
+    "https://analytics.usa.gov/data/agriculture/os-90-days.csv",
+    "https://analytics.usa.gov/data/agriculture/os-90-days.json",
+    "https://analytics.usa.gov/data/agriculture/os-browsers.csv",
+    "https://analytics.usa.gov/data/agriculture/os-browsers.json",
+    "https://analytics.usa.gov/data/agriculture/os.json",
+    "https://analytics.usa.gov/data/agriculture/realtime-event-counts.json",
+    "https://analytics.usa.gov/data/agriculture/realtime.json",
+    "https://analytics.usa.gov/data/agriculture/screen-resolution-90-days.csv",
+    "https://analytics.usa.gov/data/agriculture/screen-resolution-90-days.json",
+    "https://analytics.usa.gov/data/agriculture/submissions.json",
+    "https://analytics.usa.gov/data/agriculture/top-100000-domains-30-days.csv",
+    "https://analytics.usa.gov/data/agriculture/top-100000-domains-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/top-100000-pages-and-screens-30-days.csv",
+    "https://analytics.usa.gov/data/agriculture/top-100000-pages-and-screens-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/top-cities-realtime.csv",
+    "https://analytics.usa.gov/data/agriculture/top-cities-realtime.json",
+    "https://analytics.usa.gov/data/agriculture/top-countries-realtime.csv",
+    "https://analytics.usa.gov/data/agriculture/top-countries-realtime.json",
+    "https://analytics.usa.gov/data/agriculture/top-downloads-30-days.csv",
+    "https://analytics.usa.gov/data/agriculture/top-downloads-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/top-downloads-7-days.csv",
+    "https://analytics.usa.gov/data/agriculture/top-downloads-7-days.json",
+    "https://analytics.usa.gov/data/agriculture/top-video-plays-30-days.csv",
+    "https://analytics.usa.gov/data/agriculture/top-video-plays-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/top-video-plays-7-days.csv",
+    "https://analytics.usa.gov/data/agriculture/top-video-plays-7-days.json",
+    "https://analytics.usa.gov/data/agriculture/total-sessions-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/was-this-page-helpful-30-days.json",
+    "https://analytics.usa.gov/data/agriculture/windows-90-days.csv",
+    "https://analytics.usa.gov/data/agriculture/windows-90-days.json",
+    "https://analytics.usa.gov/data/agriculture/windows-browsers.csv",
+    "https://analytics.usa.gov/data/agriculture/windows-browsers.json",
+    "https://analytics.usa.gov/data/agriculture/windows.csv",
+    "https://analytics.usa.gov/data/agriculture/windows.json"
+  ],
+  "files": [
+    {
+      "filename": "all-pages-realtime.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/all-pages-realtime.csv",
+      "local_path": "data_external\\dap_agriculture\\all-pages-realtime.csv",
+      "size_bytes": 347369,
+      "sha256": "98F02C3D7CFF45DB3E1D0DD36D11A4EDC5B3BE22FB7985934BCE7FE888E4CC0D",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "all-pages-realtime.json",
+      "url": "https://analytics.usa.gov/data/agriculture/all-pages-realtime.json",
+      "local_path": "data_external\\dap_agriculture\\all-pages-realtime.json",
+      "size_bytes": 634659,
+      "sha256": "586956DFF9D9F9F0607ED128268321A1AD8480B4DF344723D9EDEE8268CB6E8A",
+      "content_type": "application/json",
+      "report_name": "all-pages-realtime",
+      "agency": "agriculture",
+      "taken_at": "2026-12-07T04:06:30.285Z",
+      "meta": {
+        "name": "All Pages (Live)",
+        "description": "Pages, measured by active onsite users, for all sites."
+      },
+      "record_count": 4981
+    },
+    {
+      "filename": "browsers-90-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/browsers-90-days.csv",
+      "local_path": "data_external\\dap_agriculture\\browsers-90-days.csv",
+      "size_bytes": 3091,
+      "sha256": "98795412C5400FF38D3EF0B61108C408BAC108B3EDCBAEC4B7E048BC02602F39",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "browsers-90-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/browsers-90-days.json",
+      "local_path": "data_external\\dap_agriculture\\browsers-90-days.json",
+      "size_bytes": 2347,
+      "sha256": "1F8179CC3202693C75EF69D59D905DCACBA98454207955B78DD340D62D56131F",
+      "content_type": "application/json",
+      "report_name": "browsers-90-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:49.587Z",
+      "meta": {
+        "name": "Browsers",
+        "description": "Browser demographics by user for all sites."
+      },
+      "totals_keys": [
+        "activeUsers",
+        "by_browser"
+      ]
+    },
+    {
+      "filename": "browsers.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/browsers.csv",
+      "local_path": "data_external\\dap_agriculture\\browsers.csv",
+      "size_bytes": 1483,
+      "sha256": "B1775E1B59A934537282A39BF5C58D2DBB609F585B44EF8B4A28034F70A79FA0",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "browsers.json",
+      "url": "https://analytics.usa.gov/data/agriculture/browsers.json",
+      "local_path": "data_external\\dap_agriculture\\browsers.json",
+      "size_bytes": 3071,
+      "sha256": "95BC7F0390DBBC3DAFFD04028FA3F39111A38E15DF94D0FB04C133F4ED4263E9",
+      "content_type": "application/json",
+      "report_name": "browsers",
+      "agency": "agriculture",
+      "taken_at": "2025-02-05T10:08:07.221Z",
+      "meta": {
+        "name": "Browsers",
+        "description": "30 days of browser demographics by user for all sites."
+      },
+      "totals_keys": [
+        "totalUsers",
+        "by_browser"
+      ]
+    },
+    {
+      "filename": "daily-sessions-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/daily-sessions-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\daily-sessions-30-days.csv",
+      "size_bytes": 563,
+      "sha256": "34FE29FF24F0F6905BBFF2CB1C09E95F9A28F99E9E6A9B801333CABD2177BDF5",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "daily-sessions-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/daily-sessions-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\daily-sessions-30-days.json",
+      "size_bytes": 2796,
+      "sha256": "4781CCFADDD182D3ACF77AA7D45C3739D70C59929C64CC18FA8428158A5B6FB0",
+      "content_type": "application/json",
+      "report_name": "daily-sessions-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:15:17.514Z",
+      "meta": {
+        "name": "Daily sessions over 30 days",
+        "description": "Visits for all sites broken down by day over 30 days."
+      },
+      "record_count": 30
+    },
+    {
+      "filename": "device-model.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/device-model.csv",
+      "local_path": "data_external\\dap_agriculture\\device-model.csv",
+      "size_bytes": 260379,
+      "sha256": "9F652F394907885F43BEF84F07052AA1FC11287CCAFC17E031812D539B56EF19",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "device-model.json",
+      "url": "https://analytics.usa.gov/data/agriculture/device-model.json",
+      "local_path": "data_external\\dap_agriculture\\device-model.json",
+      "size_bytes": 77451,
+      "sha256": "0DFE34E1830F6AE49A7193975106ABC84F792ACB204C070E24E0081CB6C196C6",
+      "content_type": "application/json",
+      "report_name": "device-model",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:38.683Z",
+      "meta": {
+        "name": "Device Model",
+        "description": "90 days of mobile device model demographics by user for all sites."
+      },
+      "totals_keys": [
+        "activeUsers",
+        "by_mobile_device"
+      ]
+    },
+    {
+      "filename": "devices-90-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/devices-90-days.csv",
+      "local_path": "data_external\\dap_agriculture\\devices-90-days.csv",
+      "size_bytes": 485,
+      "sha256": "C5E692EBF0038365DBF25CF7674AF56FCB13A9689CFCDF30DD8F31AEFB5745D0",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "devices-90-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/devices-90-days.json",
+      "local_path": "data_external\\dap_agriculture\\devices-90-days.json",
+      "size_bytes": 1483,
+      "sha256": "F54F04A525E4B255B57E8CE0144462A7D7C6BE07B703781A1072689DDA873A9D",
+      "content_type": "application/json",
+      "report_name": "devices-90-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:30.374Z",
+      "meta": {
+        "name": "Devices",
+        "description": "Desktop/mobile/tablet demographics by user for all sites."
+      },
+      "totals_keys": [
+        "activeUsers",
+        "by_device"
+      ]
+    },
+    {
+      "filename": "devices.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/devices.csv",
+      "local_path": "data_external\\dap_agriculture\\devices.csv",
+      "size_bytes": 251,
+      "sha256": "92885AC4022349689ABDF9ED7CA82DBF0ADCF7E2A48273A1DA6FD0E5C10C6410",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "devices.json",
+      "url": "https://analytics.usa.gov/data/agriculture/devices.json",
+      "local_path": "data_external\\dap_agriculture\\devices.json",
+      "size_bytes": 2503,
+      "sha256": "F6FDFDD1B3466865120AD454616F9ED6D5FCF841BF6B6E2A7D534A961A303D8B",
+      "content_type": "application/json",
+      "report_name": "devices",
+      "agency": "agriculture",
+      "taken_at": "2025-02-05T10:08:03.032Z",
+      "meta": {
+        "name": "Devices",
+        "description": "30 days of desktop/mobile/tablet demographics by user for all sites."
+      },
+      "totals_keys": [
+        "totalUsers",
+        "by_device"
+      ]
+    },
+    {
+      "filename": "engagement-duration-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/engagement-duration-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\engagement-duration-30-days.json",
+      "size_bytes": 813,
+      "sha256": "4840ADBE2B8FAAD95A7FABE7F96629BC53741502D32674E3FB949CC9547D7A1B",
+      "content_type": "application/json",
+      "report_name": "engagement-duration-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:14:37.018Z",
+      "meta": {
+        "name": "User engagement duration (30 Days)",
+        "description": "The number of seconds that users were engaged with all sites and the total number of sessions for the past 30 days."
+      },
+      "record_count": 1
+    },
+    {
+      "filename": "engagement-rate-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/engagement-rate-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\engagement-rate-30-days.json",
+      "size_bytes": 650,
+      "sha256": "2EAC7C14C80911FD6CB1584192457F664962EB98FD8EAF7E5C527E8300CFB0FF",
+      "content_type": "application/json",
+      "report_name": "engagement-rate-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:14:35.995Z",
+      "meta": {
+        "name": "Engagement rate (30 Days)",
+        "description": "Percent of sessions where the user was engaged over the past 30 days."
+      },
+      "record_count": 1
+    },
+    {
+      "filename": "languages-90-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/languages-90-days.csv",
+      "local_path": "data_external\\dap_agriculture\\languages-90-days.csv",
+      "size_bytes": 36072,
+      "sha256": "572EF6EF2C96F8591F65BC21739B70875BDE2CD80000385F6EEE8AAF07F04161",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "languages-90-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/languages-90-days.json",
+      "local_path": "data_external\\dap_agriculture\\languages-90-days.json",
+      "size_bytes": 11453,
+      "sha256": "3A8810933E19252970B072C9A94609C494104094E8B6FEAE4401009FCDD65EB2",
+      "content_type": "application/json",
+      "report_name": "languages-90-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:20.950Z",
+      "meta": {
+        "name": "Browser Language",
+        "description": "Browser language demographics by user for all sites."
+      },
+      "totals_keys": [
+        "activeUsers",
+        "by_language",
+        "by_language_code"
+      ]
+    },
+    {
+      "filename": "os-90-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/os-90-days.csv",
+      "local_path": "data_external\\dap_agriculture\\os-90-days.csv",
+      "size_bytes": 1267,
+      "sha256": "36C3A7C89F93A5148F7FC8C10146CE9F329F94515439A76ACFBFECDAFDC75885",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "os-90-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/os-90-days.json",
+      "local_path": "data_external\\dap_agriculture\\os-90-days.json",
+      "size_bytes": 1900,
+      "sha256": "BE4BE15EC9B536156341636DBC323DFEDB5BA5E37A27F271DF42D537978BD05A",
+      "content_type": "application/json",
+      "report_name": "os-90-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:39.588Z",
+      "meta": {
+        "name": "Operating Systems",
+        "description": "Operating system demographics by user for all sites."
+      },
+      "totals_keys": [
+        "activeUsers",
+        "by_os"
+      ]
+    },
+    {
+      "filename": "os-browsers.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/os-browsers.csv",
+      "local_path": "data_external\\dap_agriculture\\os-browsers.csv",
+      "size_bytes": 9010,
+      "sha256": "ACB313DFB0650A688FA2E44EF3002B2BF01314F874FEE8D38EFC0F1F705AC33B",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "os-browsers.json",
+      "url": "https://analytics.usa.gov/data/agriculture/os-browsers.json",
+      "local_path": "data_external\\dap_agriculture\\os-browsers.json",
+      "size_bytes": 2089,
+      "sha256": "78777360B2ABDF4E25931D200FF1076E98FE20362B43C22A40A669196E82A485",
+      "content_type": "application/json",
+      "report_name": "os-browsers",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:52.868Z",
+      "meta": {
+        "name": "OS-browser combinations",
+        "description": "90 days of browser and OS demographics by user for all sites."
+      },
+      "totals_keys": [
+        "activeUsers"
+      ]
+    },
+    {
+      "filename": "os.json",
+      "url": "https://analytics.usa.gov/data/agriculture/os.json",
+      "local_path": "data_external\\dap_agriculture\\os.json",
+      "size_bytes": 2712,
+      "sha256": "0E28D3B54DEFD80590899AEF9B983AE128FB6ABBCE1E2F424D61DBEC42C7FAC8",
+      "content_type": "application/json",
+      "report_name": "os",
+      "agency": "agriculture",
+      "taken_at": "2025-02-05T10:08:04.195Z",
+      "meta": {
+        "name": "Operating Systems",
+        "description": "30 days of operating system demographics by user for all sites."
+      },
+      "totals_keys": [
+        "totalUsers",
+        "by_os"
+      ]
+    },
+    {
+      "filename": "realtime-event-counts.json",
+      "url": "https://analytics.usa.gov/data/agriculture/realtime-event-counts.json",
+      "local_path": "data_external\\dap_agriculture\\realtime-event-counts.json",
+      "size_bytes": 2093,
+      "sha256": "6E42C5C0F36378DF12E78DD5714B068C065D4AD11C3A6DC6B6FC2470E030BFEF",
+      "content_type": "application/json",
+      "report_name": "realtime-event-counts",
+      "agency": "agriculture",
+      "taken_at": "2026-12-07T04:06:25.238Z",
+      "meta": {
+        "name": "Number of events of each type realtime",
+        "description": "Number of current events for each event name across all sites."
+      },
+      "record_count": 20
+    },
+    {
+      "filename": "realtime.json",
+      "url": "https://analytics.usa.gov/data/agriculture/realtime.json",
+      "local_path": "data_external\\dap_agriculture\\realtime.json",
+      "size_bytes": 612,
+      "sha256": "8257904FB1104398EC54D8EEDE572B35308099E0065624811226CF38750B4981",
+      "content_type": "application/json",
+      "report_name": "realtime",
+      "agency": "agriculture",
+      "taken_at": "2026-12-07T04:06:24.326Z",
+      "meta": {
+        "name": "Active users and page views realtime",
+        "description": "Number of users currently visiting all sites and the number of page views."
+      },
+      "record_count": 1
+    },
+    {
+      "filename": "screen-resolution-90-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/screen-resolution-90-days.csv",
+      "local_path": "data_external\\dap_agriculture\\screen-resolution-90-days.csv",
+      "size_bytes": 260695,
+      "sha256": "46D9E99EC86AE5D43F4204E5AB40581397A907CA3C4F4D188C52EB52AE270BE9",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "screen-resolution-90-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/screen-resolution-90-days.json",
+      "local_path": "data_external\\dap_agriculture\\screen-resolution-90-days.json",
+      "size_bytes": 83819,
+      "sha256": "979D5CDD4B30D2B846C37066FDD1BC14456F0AED03C8E1F36A7FFB9E2E64D973",
+      "content_type": "application/json",
+      "report_name": "screen-resolution-90-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:05.204Z",
+      "meta": {
+        "name": "Screen Resolution",
+        "description": "Screen resolution demographics by user for all sites."
+      },
+      "totals_keys": [
+        "activeUsers",
+        "by_screen_resolution"
+      ]
+    },
+    {
+      "filename": "top-100000-domains-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-100000-domains-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-100000-domains-30-days.csv",
+      "size_bytes": 6741,
+      "sha256": "AF8D6E09A2B0CAA784D305B52706371826DECD1720CE5A784C937925040535D0",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-100000-domains-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-100000-domains-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-100000-domains-30-days.json",
+      "size_bytes": 24716,
+      "sha256": "5EADFF92E9BD0217E33197958D3B4728AE03B33A4DBD10D39851A7F72C837428",
+      "content_type": "application/json",
+      "report_name": "top-100000-domains-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:15:17.651Z",
+      "meta": {
+        "name": "Top 100000 Domains (30 Days)",
+        "description": "Last 30 days' domains, measured by page views and sessions, for the top 10000 sites."
+      },
+      "record_count": 224
+    },
+    {
+      "filename": "top-100000-pages-and-screens-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-100000-pages-and-screens-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-100000-pages-and-screens-30-days.csv",
+      "size_bytes": 13124581,
+      "sha256": "8587926D302ABA83730963A3C2905F24BC908284ADE50E28B664D932AF213B43",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-100000-pages-and-screens-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-100000-pages-and-screens-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-100000-pages-and-screens-30-days.json",
+      "size_bytes": 22670754,
+      "sha256": "6CC2C55C9C9F5F9CBE02F3C7147DD0F7A4F32C72DD5528D04DAA3B133018F69C",
+      "content_type": "application/json",
+      "report_name": "top-100000-pages-and-screens-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-05T20:55:31.913Z",
+      "meta": {
+        "name": "Top 100000 pages and screens people are viewing (30 days)",
+        "description": "The top 100000 pages, measured by active onsite users, for all sites."
+      },
+      "record_count": 100000
+    },
+    {
+      "filename": "top-cities-realtime.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-cities-realtime.csv",
+      "local_path": "data_external\\dap_agriculture\\top-cities-realtime.csv",
+      "size_bytes": 42819,
+      "sha256": "EF703573527D1339F0A893368030AB42FA9A7FB24A93CDA95A45A464D5991609",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-cities-realtime.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-cities-realtime.json",
+      "local_path": "data_external\\dap_agriculture\\top-cities-realtime.json",
+      "size_bytes": 78401,
+      "sha256": "515677D55C25236E34DF9BDAF2925B30E280CEB4313ACF55677BF9F5D6616E74",
+      "content_type": "application/json",
+      "report_name": "top-cities-realtime",
+      "agency": "agriculture",
+      "taken_at": "2026-12-07T04:06:27.199Z",
+      "meta": {
+        "name": "Top Cities (Live)",
+        "description": "Top cities for active onsite users."
+      },
+      "totals_keys": [
+        "activeUsers",
+        "by_city"
+      ]
+    },
+    {
+      "filename": "top-countries-realtime.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-countries-realtime.csv",
+      "local_path": "data_external\\dap_agriculture\\top-countries-realtime.csv",
+      "size_bytes": 1560,
+      "sha256": "902B59E687A1FCA9BF36A330B4D7F8A2408E178F6BF0E9D1AF1185EE8AE54385",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-countries-realtime.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-countries-realtime.json",
+      "local_path": "data_external\\dap_agriculture\\top-countries-realtime.json",
+      "size_bytes": 9895,
+      "sha256": "FADA3231380030EF4E9447D5D32B2A0A7FBF2ED2BE5D34859F87937019D3A6A3",
+      "content_type": "application/json",
+      "report_name": "top-countries-realtime",
+      "agency": "agriculture",
+      "taken_at": "2026-12-07T04:06:28.086Z",
+      "meta": {
+        "name": "Top Countries (Live)",
+        "description": "Top countries for active onsite users."
+      },
+      "record_count": 128
+    },
+    {
+      "filename": "top-downloads-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-downloads-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-downloads-30-days.csv",
+      "size_bytes": 21698,
+      "sha256": "88AAC5D20FB120AE2E9507F7B2ABC4C7013D1CC5FA90EC2AC2A2FF9EEF7EBA7B",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-downloads-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-downloads-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-downloads-30-days.json",
+      "size_bytes": 32804,
+      "sha256": "A743CC70966B3FBEF5EE370E85C53622BD56811F65EA6BE1871673E3B47D3625",
+      "content_type": "application/json",
+      "report_name": "top-downloads-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:14:45.762Z",
+      "meta": {
+        "name": "Top Downloads",
+        "description": "Top 100 downloads"
+      },
+      "record_count": 100
+    },
+    {
+      "filename": "top-downloads-7-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-downloads-7-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-downloads-7-days.csv",
+      "size_bytes": 21045,
+      "sha256": "C9E1D8CE36FFDD104E43A32C6C2F652945696611A4B3AAE42133887E44AD4C91",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-downloads-7-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-downloads-7-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-downloads-7-days.json",
+      "size_bytes": 32056,
+      "sha256": "78FF2B3F4F2D8D85A05FA1207922024187475C59DD59D7B51F7583697DC5524B",
+      "content_type": "application/json",
+      "report_name": "top-downloads-7-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:14:45.397Z",
+      "meta": {
+        "name": "Top Downloads",
+        "description": "Top 100 downloads"
+      },
+      "record_count": 100
+    },
+    {
+      "filename": "top-video-plays-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-video-plays-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-video-plays-30-days.csv",
+      "size_bytes": 12932,
+      "sha256": "BA9221198D56506BEF2E6CC9DD15FCC7DAB2F4BD178B48F48DC040DC506CE197",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-video-plays-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-video-plays-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-video-plays-30-days.json",
+      "size_bytes": 25030,
+      "sha256": "2A34E8C47C89913FE45AC4894FC3CDAC8931494E855D6FD2CB4DAE24B26174C6",
+      "content_type": "application/json",
+      "report_name": "top-video-plays-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:15:19.322Z",
+      "meta": {
+        "name": "Top video plays",
+        "description": "Top 100 video plays"
+      },
+      "record_count": 96
+    },
+    {
+      "filename": "top-video-plays-7-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-video-plays-7-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-video-plays-7-days.csv",
+      "size_bytes": 5207,
+      "sha256": "0AC8D9BFA1105D94484445E579C2E75859593992C52764666FDC3D3DD6D31575",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-video-plays-7-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-video-plays-7-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-video-plays-7-days.json",
+      "size_bytes": 11419,
+      "sha256": "0AA614D04015142D76E6CA1FCB8E77D679DCD16BF4E446940A8DF33ED040F53F",
+      "content_type": "application/json",
+      "report_name": "top-video-plays-7-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:15:18.603Z",
+      "meta": {
+        "name": "Top video plays",
+        "description": "Top 100 video plays"
+      },
+      "record_count": 41
+    },
+    {
+      "filename": "total-sessions-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/total-sessions-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\total-sessions-30-days.json",
+      "size_bytes": 640,
+      "sha256": "1E4951E5886599D0D9C89D4B8D0F8339D1BF95E11D946B10A4866385A809C78E",
+      "content_type": "application/json",
+      "report_name": "total-sessions-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:01.812Z",
+      "meta": {
+        "name": "Sessions in the last 30 days",
+        "description": "Total count of visits for all sites in the last 30 days."
+      },
+      "record_count": 1
+    },
+    {
+      "filename": "windows-90-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/windows-90-days.csv",
+      "local_path": "data_external\\dap_agriculture\\windows-90-days.csv",
+      "size_bytes": 962,
+      "sha256": "8BEE6310CAC8D9479136A85EBEF9E02804B0A9CEEC88D02B48AC4CBB06CB3076",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "windows-90-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/windows-90-days.json",
+      "local_path": "data_external\\dap_agriculture\\windows-90-days.json",
+      "size_bytes": 1829,
+      "sha256": "B5CFD0A70513BE95FDADEF9875E41DD9E11CD61E13A71A04214679C8381F115F",
+      "content_type": "application/json",
+      "report_name": "windows-90-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:44.985Z",
+      "meta": {
+        "name": "Windows",
+        "description": "Windows users, broken down by operating system version and date, for all sites."
+      },
+      "totals_keys": [
+        "activeUsers",
+        "by_os_version"
+      ]
+    },
+    {
+      "filename": "windows-browsers.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/windows-browsers.csv",
+      "local_path": "data_external\\dap_agriculture\\windows-browsers.csv",
+      "size_bytes": 3738,
+      "sha256": "6ACDD38ED67A038849EECC6C72A0C5B5F6B41BE3544795225DFCFEB543344210",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "windows-browsers.json",
+      "url": "https://analytics.usa.gov/data/agriculture/windows-browsers.json",
+      "local_path": "data_external\\dap_agriculture\\windows-browsers.json",
+      "size_bytes": 2319,
+      "sha256": "696965C2401F8BD58FDCE5C7573E5C03F1B26DAE9AA95B3FEFC9B79ACCD74502",
+      "content_type": "application/json",
+      "report_name": "windows-browsers",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:12:53.740Z",
+      "meta": {
+        "name": "Windows-browser combinations",
+        "description": "90 days of Windows versions and browser demographics by user for all sites."
+      },
+      "totals_keys": [
+        "activeUsers"
+      ]
+    },
+    {
+      "filename": "windows.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/windows.csv",
+      "local_path": "data_external\\dap_agriculture\\windows.csv",
+      "size_bytes": 478,
+      "sha256": "3C1A808F93D1683E3012CB92DA4B8BF76852E6024CCBFF2FF5CDA1AE09BB2612",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "windows.json",
+      "url": "https://analytics.usa.gov/data/agriculture/windows.json",
+      "local_path": "data_external\\dap_agriculture\\windows.json",
+      "size_bytes": 2870,
+      "sha256": "922720C289932189C4B4BAB59505A42E4B557735A26396973DFB0B51433B7DAD",
+      "content_type": "application/json",
+      "report_name": "windows",
+      "agency": "agriculture",
+      "taken_at": "2025-02-05T10:08:06.222Z",
+      "meta": {
+        "name": "Windows",
+        "description": "30 days of Windows users, broken down by operating system version and date, for all sites."
+      },
+      "totals_keys": [
+        "totalUsers",
+        "by_os_version"
+      ]
+    },
+    {
+      "filename": "today.json",
+      "url": "https://analytics.usa.gov/data/agriculture/today.json",
+      "local_path": "data_external\\dap_agriculture\\today.json",
+      "size_bytes": 1422,
+      "sha256": "7C755C1E80002ED389BABF54DBBEC491D54D4E859E74A8F185D0D0EE2AFC3B9F",
+      "content_type": "application/json",
+      "report_name": "today",
+      "agency": "agriculture",
+      "taken_at": "2024-10-15T12:40:52.961Z",
+      "meta": {
+        "name": "Yesterday",
+        "description": "Yesterdays's visits for all sites."
+      },
+      "record_count": 8
+    },
+    {
+      "filename": "top-domains-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-domains-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-domains-30-days.json",
+      "size_bytes": 3526,
+      "sha256": "ECAC4E95D421E5B9BD3EBDD3983750681E9F04FB4E2DCA57CCC6CCEF00528459",
+      "content_type": "application/json",
+      "report_name": "top-domains-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:14:17.849Z",
+      "meta": {
+        "name": "Top Domains",
+        "description": "Top 30 domains, measured by visits, for all sites."
+      },
+      "record_count": 30
+    },
+    {
+      "filename": "top-pages-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-pages-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-pages-30-days.json",
+      "size_bytes": 7769,
+      "sha256": "A65CC14B4F1AB7795B01B72E7CB16FFE45A75451635789C85CD003EFAD8AC7DA",
+      "content_type": "application/json",
+      "report_name": "top-pages-30-days",
+      "agency": "agriculture",
+      "taken_at": "2024-10-15T10:26:18.831Z",
+      "meta": {
+        "name": "Top Pages (30 Days)",
+        "description": "Top 30 pages for the last 30 days, measured by page views, for all sites."
+      },
+      "record_count": 30
+    },
+    {
+      "filename": "top-pages-7-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-pages-7-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-pages-7-days.json",
+      "size_bytes": 7865,
+      "sha256": "DF02E6F78CCDDD3135428C776F4AB61CD3C33B9EA5EB9786B1D1FAF29453AF33",
+      "content_type": "application/json",
+      "report_name": "top-pages-7-days",
+      "agency": "agriculture",
+      "taken_at": "2024-10-15T10:26:07.934Z",
+      "meta": {
+        "name": "Top Pages (7 Days)",
+        "description": "Top 30 pages for the last week, measured by page views, for all sites."
+      },
+      "record_count": 30
+    },
+    {
+      "filename": "top-pages-realtime.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-pages-realtime.json",
+      "local_path": "data_external\\dap_agriculture\\top-pages-realtime.json",
+      "size_bytes": 4847,
+      "sha256": "EA8C0AD9FA4380DE5F4E0F14E9EBF39A82FC1467F0E0DF3C6840BDCB8569F5C5",
+      "content_type": "application/json",
+      "report_name": "top-pages-realtime",
+      "agency": "agriculture",
+      "taken_at": "2026-12-07T04:06:29.095Z",
+      "meta": {
+        "name": "Top Pages (Live)",
+        "description": "The top 30 pages, measured by active onsite users, for all sites."
+      },
+      "record_count": 30
+    },
+    {
+      "filename": "top-traffic-sources-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-traffic-sources-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-traffic-sources-30-days.json",
+      "size_bytes": 3837,
+      "sha256": "1269494CA77B615BCD985D092C67E11B199A85302E5372EE7E834916045A98AE",
+      "content_type": "application/json",
+      "report_name": "top-traffic-sources-30-days",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:14:23.976Z",
+      "meta": {
+        "name": "Top Traffic Sources (30 Days)",
+        "description": "Top 20 traffic sources for the last 30 days, measured by visits, for all sites."
+      },
+      "record_count": 20
+    },
+    {
+      "filename": "top-exit-pages-30-days.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-exit-pages-30-days.json",
+      "local_path": "data_external\\dap_agriculture\\top-exit-pages-30-days.json",
+      "size_bytes": 6201,
+      "sha256": "C271E7A7FA5F1C964FC1B43D5AAF4DEA2754B9AAAF4A82565623269EFC815F63",
+      "content_type": "application/json",
+      "report_name": "top-exit-pages-30-days",
+      "agency": "agriculture",
+      "taken_at": "2024-02-29T10:51:30.456Z",
+      "meta": {
+        "name": "Top Exit Pages (30 Days)",
+        "description": "Last 30 days' Exit page paths, measured by visits, for all sites."
+      },
+      "record_count": 20
+    },
+    {
+      "filename": "top-downloads-yesterday.json",
+      "url": "https://analytics.usa.gov/data/agriculture/top-downloads-yesterday.json",
+      "local_path": "data_external\\dap_agriculture\\top-downloads-yesterday.json",
+      "size_bytes": 32277,
+      "sha256": "D537163A7CBC5F9890F785B550EE046786374A615DD4668988D7A0F2847DEA6E",
+      "content_type": "application/json",
+      "report_name": "top-downloads-yesterday",
+      "agency": "agriculture",
+      "taken_at": "2026-12-06T16:14:39.299Z",
+      "meta": {
+        "name": "Top Downloads",
+        "description": "Top 100 downloads"
+      },
+      "record_count": 100
+    },
+    {
+      "filename": "language.json",
+      "url": "https://analytics.usa.gov/data/agriculture/language.json",
+      "local_path": "data_external\\dap_agriculture\\language.json",
+      "size_bytes": 13807,
+      "sha256": "00A46ACB396F0745508E2BD0E552C41FD4223DC82EA74F307F89FC402E82D622",
+      "content_type": "application/json",
+      "report_name": "language",
+      "agency": "agriculture",
+      "taken_at": "2025-02-05T10:03:12.653Z",
+      "meta": {
+        "name": "Browser Language",
+        "description": "90 days of browser language demographics by user for all sites."
+      },
+      "totals_keys": [
+        "totalUsers",
+        "by_language",
+        "by_language_code"
+      ]
+    },
+    {
+      "filename": "screen-size.json",
+      "url": "https://analytics.usa.gov/data/agriculture/screen-size.json",
+      "local_path": "data_external\\dap_agriculture\\screen-size.json",
+      "size_bytes": 150203,
+      "sha256": "CAF170FFCAE4E78BD0C153200D626C93396EC8E99F3DF7C19B135DC7DFF47A4B",
+      "content_type": "application/json",
+      "report_name": "screen-size",
+      "agency": null,
+      "taken_at": "2024-08-22T10:04:18.250Z",
+      "meta": {
+        "name": "Screen Resolution",
+        "description": "90 days of Screen Resolution visits for all sites."
+      },
+      "totals_keys": [
+        "visits",
+        "by_screen_resolution"
+      ]
+    },
+    {
+      "filename": "all-domains-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/all-domains-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\all-domains-30-days.csv",
+      "size_bytes": 4521,
+      "sha256": "56A49FE28BC4AD5D7AA5BA91F20E37030EB28A9D54B19C574EF515112089BD8E",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-domains-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-domains-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-domains-30-days.csv",
+      "size_bytes": 735,
+      "sha256": "B7450E00CC8013B803D5670B9FBF4713159A55E7F7D3874F904128806F206314",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-pages-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-pages-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-pages-30-days.csv",
+      "size_bytes": 3161,
+      "sha256": "3EFFC97BD40AA4258D6E8B4AF4FA676048C6F0C5AB2284DCCB61A03AD32BFAF8",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "top-traffic-sources-30-days.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/top-traffic-sources-30-days.csv",
+      "local_path": "data_external\\dap_agriculture\\top-traffic-sources-30-days.csv",
+      "size_bytes": 858,
+      "sha256": "AE7508B53685935005A33CED94FB44AF89EF4A66B70F5215D9B1E5845963F281",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "os.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/os.csv",
+      "local_path": "data_external\\dap_agriculture\\os.csv",
+      "size_bytes": 640,
+      "sha256": "254A9542D989D6A749C3DCA2D557EB126986F4D2919932F87F2CC1E5BC1F1E37",
+      "content_type": "text/csv"
+    },
+    {
+      "filename": "today.csv",
+      "url": "https://analytics.usa.gov/data/agriculture/today.csv",
+      "local_path": "data_external\\dap_agriculture\\today.csv",
+      "size_bytes": 269,
+      "sha256": "DC02FDDBE212F4031ED4E14B65FF9D4945DA94899D2C640896FA9CEF0D2D67AA",
+      "content_type": "text/csv"
+    }
+  ],
+  "unavailable_candidates": [
+    {
+      "url": "https://analytics.usa.gov/data/agriculture/submissions.json",
+      "status_code": 403
+    },
+    {
+      "url": "https://analytics.usa.gov/data/agriculture/was-this-page-helpful-30-days.json",
+      "status_code": 403
+    }
+  ],
+  "historical_api_status": {
+    "endpoint_pattern": "https://api.gsa.gov/analytics/dap/v2.0/agencies/agriculture/reports/<report>/data",
+    "requires_api_key": true,
+    "api_key_configured": false,
+    "note": "Full historical 2026 multi-month series via api.gsa.gov requires a free api.data.gov API key. Public static JSON/CSV files under /data/agriculture/ cover rolling windows (today/7-day/30-day/realtime) as documented in each file's metadata."
+  }
+}
