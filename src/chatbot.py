@@ -309,42 +309,99 @@ def ask_strategic_assistant(
             return {"mode": "live_llm", "answer": ans, "provider": cfg.provider, "model": cfg.model, "error": None}
 
         if cfg.provider == "gemini":
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{cfg.model}:generateContent"
-            payload = {
-                "systemInstruction": {"parts": [{"text": system_prompt}]},
-                "contents": [
-                    {"role": "model" if m["role"] == "assistant" else "user", "parts": [{"text": m["content"]}]}
-                    for m in trimmed_history
-                ]
-                + [{"role": "user", "parts": [{"text": question}]}],
-                "generationConfig": {"temperature": 0.2, "maxOutputTokens": MAX_OUTPUT_TOKENS},
-            }
-            resp = requests.post(url, params={"key": cfg.api_key}, json=payload, timeout=REQUEST_TIMEOUT_S)
-            if not resp.ok:
-    try:
-        api_error = resp.json().get("error", {})
-        detail = str(api_error.get("message", "No explanation returned."))
-    except ValueError:
-        detail = "The server returned a non-JSON error."
-
-    detail = detail.replace(cfg.api_key, "[REDACTED]")
-
-    return {
-        "mode": "api_error_fallback",
-        "answer": (
-            "**AI response unavailable.** "
-            "The content below is saved project evidence.\n\n"
-            + select_relevant_evidence(
-                question, evidence_pack, ui_context=ui_context
+            url = (
+                "https://generativelanguage.googleapis.com/v1beta/models/"
+                f"{cfg.model}:generateContent"
             )
-        ),
-        "provider": cfg.provider,
-        "model": cfg.model,
-        "error": f"Gemini HTTP {resp.status_code}: {detail[:800]}",
-    }
+
+            payload = {
+                "systemInstruction": {
+                    "parts": [{"text": system_prompt}]
+                },
+                "contents": [
+                    {
+                        "role": (
+                            "model" if m["role"] == "assistant" else "user"
+                        ),
+                        "parts": [{"text": m["content"]}],
+                    }
+                    for m in trimmed_history
+                ] + [
+                    {
+                        "role": "user",
+                        "parts": [{"text": question}],
+                    }
+                ],
+                "generationConfig": {
+                    "temperature": 0.2,
+                    "maxOutputTokens": MAX_OUTPUT_TOKENS,
+                },
+            }
+
+            resp = requests.post(
+                url,
+                headers={"x-goog-api-key": cfg.api_key},
+                json=payload,
+                timeout=REQUEST_TIMEOUT_S,
+            )
+
+            if not resp.ok:
+                try:
+                    api_error = resp.json().get("error", {})
+                    detail = str(
+                        api_error.get("message", "No explanation returned.")
+                    )
+                except ValueError:
+                    detail = "The server returned a non-JSON error."
+
+                detail = detail.replace(cfg.api_key, "[REDACTED]")
+
+                return {
+                    "mode": "api_error_fallback",
+                    "answer": (
+                        "**AI response unavailable.** "
+                        "The content below is saved project evidence.\n\n"
+                        + select_relevant_evidence(
+                            question,
+                            evidence_pack,
+                            ui_context=ui_context,
+                        )
+                    ),
+                    "provider": cfg.provider,
+                    "model": cfg.model,
+                    "error": (
+                        f"Gemini HTTP {resp.status_code}: {detail[:800]}"
+                    ),
+                }
+
             data = resp.json()
-            ans = data["candidates"][0]["content"]["parts"][0]["text"]
-            return {"mode": "live_llm", "answer": ans, "provider": cfg.provider, "model": cfg.model, "error": None}
+            candidates = data.get("candidates", [])
+            parts = (
+                candidates[0].get("content", {}).get("parts", [])
+                if candidates else []
+            )
+            answer = "\n".join(
+                part["text"]
+                for part in parts
+                if part.get("text") and not part.get("thought")
+            )
+
+            if not answer:
+                return {
+                    "mode": "api_error_fallback",
+                    "answer": "Gemini returned no answer text. Try again.",
+                    "provider": cfg.provider,
+                    "model": cfg.model,
+                    "error": "Gemini returned no usable text.",
+                }
+
+            return {
+                "mode": "live_llm",
+                "answer": answer,
+                "provider": cfg.provider,
+                "model": cfg.model,
+                "error": None,
+            }
 
         if cfg.provider == "anthropic":
             url = "https://api.anthropic.com/v1/messages"
