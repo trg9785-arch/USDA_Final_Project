@@ -320,7 +320,28 @@ def ask_strategic_assistant(
                 "generationConfig": {"temperature": 0.2, "maxOutputTokens": MAX_OUTPUT_TOKENS},
             }
             resp = requests.post(url, params={"key": cfg.api_key}, json=payload, timeout=REQUEST_TIMEOUT_S)
-            resp.raise_for_status()
+            if not resp.ok:
+    try:
+        api_error = resp.json().get("error", {})
+        detail = str(api_error.get("message", "No explanation returned."))
+    except ValueError:
+        detail = "The server returned a non-JSON error."
+
+    detail = detail.replace(cfg.api_key, "[REDACTED]")
+
+    return {
+        "mode": "api_error_fallback",
+        "answer": (
+            "**AI response unavailable.** "
+            "The content below is saved project evidence.\n\n"
+            + select_relevant_evidence(
+                question, evidence_pack, ui_context=ui_context
+            )
+        ),
+        "provider": cfg.provider,
+        "model": cfg.model,
+        "error": f"Gemini HTTP {resp.status_code}: {detail[:800]}",
+    }
             data = resp.json()
             ans = data["candidates"][0]["content"]["parts"][0]["text"]
             return {"mode": "live_llm", "answer": ans, "provider": cfg.provider, "model": cfg.model, "error": None}
