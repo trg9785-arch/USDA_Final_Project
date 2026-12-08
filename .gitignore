@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Python cache and testing artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+~$*.docx
+~$*.xlsx
+
+# Raw data and large reference archive (do not publish without authorization)
+data_original/
+reference/
