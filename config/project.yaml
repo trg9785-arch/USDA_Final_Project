@@ -1,0 +1,55 @@
+project:
+  name: "USDA.gov Digital Self-Service & Traffic Quality Analytics"
+  course: "QM 389"
+  group: "Group 2"
+  presentation_date: "2026-12-10"
+  team_members:
+    - "Riley Gross"
+    - "Preston Fisher"
+    - "Advik Bablani"
+    - "Grant Moreland"
+  version: "2.0.0"
+
+paths:
+  raw_workbook: "data_original/USDA _Dataset_Raw.xlsx"
+  working_workbook: "data_processed/USDA_Analysis_Working.xlsx"
+  processed_dir: "data_processed"
+  external_dir: "data_external"
+  models_dir: "models"
+  outputs_dir: "outputs"
+  docs_dir: "docs"
+  presentation_dir: "presentation"
+  submission_dir: "submission"
+
+source_integrity:
+  raw_workbook_sha256: "9BA438F75829A88D4C2AF8E06626AE95BCA3904C21AA2DB6A5A565E1E15475D4"
+  midterm_pdf_sha256: "677C25E559F83C338F045C2ABE39D94D7F840BF976B2A48EC3B3CEE20CDF4477"
+
+sheets:
+  scoped:
+    - "Homepage"
+    - "Press Release Page"
+    - "Radio Page"
+    - "Product of USA Page"
+    - "Grants and Loans Page"
+    - "Veterans"
+  supplementary:
+    - "Disaster Resources Page"
+
+reporting_window:
+  start_date: "2025-09-08"
+  end_date: "2026-09-08"
+  ambiguous_month: 9
+  ambiguous_day: 8
+
+modeling:
+  random_state: 42
+  min_group_sessions: 10
+  high_engagement_quantile: 0.50
+  test_fraction_by_date: 0.20
+
+traffic_screening:
+  short_duration_seconds: 5.0
+  high_bounce_rate: 0.80
+  volume_zscore_threshold: 3.0
+  isolation_forest_contamination: 0.03
