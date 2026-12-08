@@ -1,0 +1,164 @@
+{
+  "name": "daily-sessions-30-days",
+  "agency": "agriculture",
+  "sampling": [],
+  "query": {
+    "metrics": [
+      {
+        "name": "sessions"
+      }
+    ],
+    "orderBys": [
+      {
+        "dimension": {
+          "orderType": "NUMERIC",
+          "dimensionName": "date"
+        }
+      }
+    ],
+    "dateRanges": [
+      {
+        "endDate": "yesterday",
+        "startDate": "30daysAgo"
+      }
+    ],
+    "dimensions": [
+      {
+        "name": "date"
+      }
+    ],
+    "limit": "10000",
+    "property": "properties/395461442",
+    "ids": "395461442"
+  },
+  "meta": {
+    "name": "Daily sessions over 30 days",
+    "description": "Visits for all sites broken down by day over 30 days."
+  },
+  "data": [
+    {
+      "date": "2026-11-06",
+      "visits": "731723"
+    },
+    {
+      "date": "2026-11-07",
+      "visits": "734086"
+    },
+    {
+      "date": "2026-11-08",
+      "visits": "760250"
+    },
+    {
+      "date": "2026-11-09",
+      "visits": "811906"
+    },
+    {
+      "date": "2026-11-10",
+      "visits": "783623"
+    },
+    {
+      "date": "2026-11-11",
+      "visits": "717311"
+    },
+    {
+      "date": "2026-11-12",
+      "visits": "832909"
+    },
+    {
+      "date": "2026-11-13",
+      "visits": "801130"
+    },
+    {
+      "date": "2026-11-14",
+      "visits": "847923"
+    },
+    {
+      "date": "2026-11-15",
+      "visits": "755598"
+    },
+    {
+      "date": "2026-11-16",
+      "visits": "943657"
+    },
+    {
+      "date": "2026-11-17",
+      "visits": "825023"
+    },
+    {
+      "date": "2026-11-18",
+      "visits": "1041288"
+    },
+    {
+      "date": "2026-11-19",
+      "visits": "1029161"
+    },
+    {
+      "date": "2026-11-20",
+      "visits": "1047795"
+    },
+    {
+      "date": "2026-11-21",
+      "visits": "1022935"
+    },
+    {
+      "date": "2026-11-22",
+      "visits": "984101"
+    },
+    {
+      "date": "2026-11-23",
+      "visits": "1083724"
+    },
+    {
+      "date": "2026-11-24",
+      "visits": "980224"
+    },
+    {
+      "date": "2026-11-25",
+      "visits": "1021467"
+    },
+    {
+      "date": "2026-11-26",
+      "visits": "795262"
+    },
+    {
+      "date": "2026-11-27",
+      "visits": "721956"
+    },
+    {
+      "date": "2026-11-28",
+      "visits": "788272"
+    },
+    {
+      "date": "2026-11-29",
+      "visits": "920897"
+    },
+    {
+      "date": "2026-11-30",
+      "visits": "1826608"
+    },
+    {
+      "date": "2026-12-01",
+      "visits": "1995916"
+    },
+    {
+      "date": "2026-12-02",
+      "visits": "1566505"
+    },
+    {
+      "date": "2026-12-03",
+      "visits": "1640370"
+    },
+    {
+      "date": "2026-12-04",
+      "visits": "1472376"
+    },
+    {
+      "date": "2026-12-05",
+      "visits": "1738201"
+    }
+  ],
+  "totals": {
+    "visits": 31222197
+  },
+  "taken_at": "2026-12-06T16:15:17.514Z"
+}

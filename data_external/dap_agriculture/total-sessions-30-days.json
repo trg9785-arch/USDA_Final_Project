@@ -1,0 +1,34 @@
+{
+  "name": "total-sessions-30-days",
+  "agency": "agriculture",
+  "sampling": [],
+  "query": {
+    "metrics": [
+      {
+        "name": "sessions"
+      }
+    ],
+    "dateRanges": [
+      {
+        "endDate": "yesterday",
+        "startDate": "30daysAgo"
+      }
+    ],
+    "limit": "10000",
+    "property": "properties/395461442",
+    "ids": "395461442"
+  },
+  "meta": {
+    "name": "Sessions in the last 30 days",
+    "description": "Total count of visits for all sites in the last 30 days."
+  },
+  "data": [
+    {
+      "visits": "30257981"
+    }
+  ],
+  "totals": {
+    "visits": 30257981
+  },
+  "taken_at": "2026-12-06T16:12:01.812Z"
+}

@@ -1,0 +1,187 @@
+{
+  "name": "top-domains-30-days",
+  "agency": "agriculture",
+  "sampling": [],
+  "query": {
+    "limit": "30",
+    "metrics": [
+      {
+        "name": "sessions"
+      }
+    ],
+    "orderBys": [
+      {
+        "desc": true,
+        "metric": {
+          "metricName": "sessions"
+        }
+      }
+    ],
+    "dateRanges": [
+      {
+        "startDate": "30daysAgo",
+        "endDate": "yesterday"
+      }
+    ],
+    "dimensions": [
+      {
+        "name": "hostName"
+      }
+    ],
+    "dimensionFilter": {
+      "andGroup": {
+        "expressions": [
+          {
+            "notExpression": {
+              "filter": {
+                "fieldName": "hostName",
+                "inListFilter": {
+                  "values": [
+                    "(other)",
+                    "other",
+                    "(not set)",
+                    "null",
+                    ""
+                  ],
+                  "caseSensitive": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "property": "properties/395461442",
+    "ids": "395461442"
+  },
+  "meta": {
+    "name": "Top Domains",
+    "description": "Top 30 domains, measured by visits, for all sites."
+  },
+  "data": [
+    {
+      "domain": "fs.usda.gov",
+      "visits": "6139273"
+    },
+    {
+      "domain": "fsis.usda.gov",
+      "visits": "5227056"
+    },
+    {
+      "domain": "search.nal.usda.gov",
+      "visits": "2591326"
+    },
+    {
+      "domain": "fna.usda.gov",
+      "visits": "2352481"
+    },
+    {
+      "domain": "fas.usda.gov",
+      "visits": "2128793"
+    },
+    {
+      "domain": "fdc.nal.usda.gov",
+      "visits": "1459947"
+    },
+    {
+      "domain": "usda.gov",
+      "visits": "1323501"
+    },
+    {
+      "domain": "aphis.usda.gov",
+      "visits": "1228216"
+    },
+    {
+      "domain": "mymarketnews.ams.usda.gov",
+      "visits": "785357"
+    },
+    {
+      "domain": "lod.nal.usda.gov",
+      "visits": "751101"
+    },
+    {
+      "domain": "npgsweb.ars-grin.gov",
+      "visits": "732167"
+    },
+    {
+      "domain": "nrcs.usda.gov",
+      "visits": "688336"
+    },
+    {
+      "domain": "esmis.nal.usda.gov",
+      "visits": "585180"
+    },
+    {
+      "domain": "ers.usda.gov",
+      "visits": "558357"
+    },
+    {
+      "domain": "rd.usda.gov",
+      "visits": "540084"
+    },
+    {
+      "domain": "phytochem.nal.usda.gov",
+      "visits": "473577"
+    },
+    {
+      "domain": "nal.usda.gov",
+      "visits": "437654"
+    },
+    {
+      "domain": "ams.usda.gov",
+      "visits": "428702"
+    },
+    {
+      "domain": "research.fs.usda.gov",
+      "visits": "427318"
+    },
+    {
+      "domain": "ars.usda.gov",
+      "visits": "424553"
+    },
+    {
+      "domain": "fsa.usda.gov",
+      "visits": "411904"
+    },
+    {
+      "domain": "biocollections.ars.usda.gov",
+      "visits": "262865"
+    },
+    {
+      "domain": "nass.usda.gov",
+      "visits": "254576"
+    },
+    {
+      "domain": "invasivespeciesinfo.gov",
+      "visits": "185582"
+    },
+    {
+      "domain": "nifa.usda.gov",
+      "visits": "178581"
+    },
+    {
+      "domain": "plants.sc.egov.usda.gov",
+      "visits": "169273"
+    },
+    {
+      "domain": "farmers.gov",
+      "visits": "163660"
+    },
+    {
+      "domain": "rma.usda.gov",
+      "visits": "133937"
+    },
+    {
+      "domain": "www.fs.usda.gov",
+      "visits": "131152"
+    },
+    {
+      "domain": "planthardiness.ars.usda.gov",
+      "visits": "103396"
+    }
+  ],
+  "totals": {
+    "visits": 31277905
+  },
+  "taken_at": "2026-12-06T16:14:17.849Z"
+}

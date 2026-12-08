@@ -1,0 +1,38 @@
+{
+  "name": "engagement-duration-30-days",
+  "agency": "agriculture",
+  "sampling": [],
+  "query": {
+    "metrics": [
+      {
+        "name": "userEngagementDuration"
+      },
+      {
+        "name": "sessions"
+      }
+    ],
+    "dateRanges": [
+      {
+        "endDate": "yesterday",
+        "startDate": "30daysAgo"
+      }
+    ],
+    "limit": "10000",
+    "property": "properties/395461442",
+    "ids": "395461442"
+  },
+  "meta": {
+    "name": "User engagement duration (30 Days)",
+    "description": "The number of seconds that users were engaged with all sites and the total number of sessions for the past 30 days."
+  },
+  "data": [
+    {
+      "userEngagementDuration": "465568991",
+      "visits": "30257981"
+    }
+  ],
+  "totals": {
+    "visits": 30257981
+  },
+  "taken_at": "2026-12-06T16:14:37.018Z"
+}

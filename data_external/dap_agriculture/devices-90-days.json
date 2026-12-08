@@ -1,0 +1,74 @@
+{
+  "name": "devices-90-days",
+  "agency": "agriculture",
+  "sampling": [],
+  "query": {
+    "metrics": [
+      {
+        "name": "activeUsers"
+      }
+    ],
+    "orderBys": [
+      {
+        "desc": true,
+        "metric": {
+          "metricName": "activeUsers"
+        }
+      }
+    ],
+    "dimensions": [
+      {
+        "name": "yearMonth"
+      },
+      {
+        "name": "deviceCategory"
+      }
+    ],
+    "dimensionFilter": {
+      "andGroup": {
+        "expressions": [
+          {
+            "notExpression": {
+              "filter": {
+                "fieldName": "deviceCategory",
+                "inListFilter": {
+                  "values": [
+                    "(other)",
+                    "other",
+                    "(not set)",
+                    "null",
+                    ""
+                  ],
+                  "caseSensitive": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "limit": "10000",
+    "property": "properties/395461442",
+    "ids": "395461442",
+    "dateRanges": [
+      {
+        "startDate": "90daysAgo",
+        "endDate": "yesterday"
+      }
+    ]
+  },
+  "meta": {
+    "name": "Devices",
+    "description": "Desktop/mobile/tablet demographics by user for all sites."
+  },
+  "totals": {
+    "activeUsers": 63570985,
+    "by_device": {
+      "desktop": 53487490,
+      "mobile": 9772140,
+      "tablet": 310166,
+      "smart tv": 1189
+    }
+  },
+  "taken_at": "2026-12-06T16:12:30.374Z"
+}

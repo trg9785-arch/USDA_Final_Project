@@ -1,0 +1,572 @@
+{
+  "name": "top-countries-realtime",
+  "agency": "agriculture",
+  "query": {
+    "metrics": [
+      {
+        "name": "activeUsers"
+      }
+    ],
+    "orderBys": [
+      {
+        "desc": true,
+        "metric": {
+          "metricName": "activeUsers"
+        }
+      }
+    ],
+    "dimensions": [
+      {
+        "name": "country"
+      }
+    ],
+    "dimensionFilter": {
+      "andGroup": {
+        "expressions": [
+          {
+            "notExpression": {
+              "filter": {
+                "fieldName": "country",
+                "inListFilter": {
+                  "values": [
+                    "(other)",
+                    "other",
+                    "(not set)",
+                    "null",
+                    ""
+                  ],
+                  "caseSensitive": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "limit": "10000",
+    "property": "properties/395461442",
+    "ids": "395461442"
+  },
+  "meta": {
+    "name": "Top Countries (Live)",
+    "description": "Top countries for active onsite users."
+  },
+  "data": [
+    {
+      "country": "United States",
+      "activeUsers": "14348"
+    },
+    {
+      "country": "China",
+      "activeUsers": "3156"
+    },
+    {
+      "country": "Brazil",
+      "activeUsers": "2620"
+    },
+    {
+      "country": "Singapore",
+      "activeUsers": "1892"
+    },
+    {
+      "country": "Hong Kong",
+      "activeUsers": "1316"
+    },
+    {
+      "country": "Japan",
+      "activeUsers": "1284"
+    },
+    {
+      "country": "Germany",
+      "activeUsers": "1122"
+    },
+    {
+      "country": "Argentina",
+      "activeUsers": "828"
+    },
+    {
+      "country": "South Korea",
+      "activeUsers": "701"
+    },
+    {
+      "country": "Colombia",
+      "activeUsers": "597"
+    },
+    {
+      "country": "Pakistan",
+      "activeUsers": "454"
+    },
+    {
+      "country": "Mexico",
+      "activeUsers": "417"
+    },
+    {
+      "country": "United Kingdom",
+      "activeUsers": "404"
+    },
+    {
+      "country": "Vietnam",
+      "activeUsers": "374"
+    },
+    {
+      "country": "Morocco",
+      "activeUsers": "350"
+    },
+    {
+      "country": "Bangladesh",
+      "activeUsers": "306"
+    },
+    {
+      "country": "Ecuador",
+      "activeUsers": "280"
+    },
+    {
+      "country": "Russia",
+      "activeUsers": "278"
+    },
+    {
+      "country": "Chile",
+      "activeUsers": "262"
+    },
+    {
+      "country": "South Africa",
+      "activeUsers": "252"
+    },
+    {
+      "country": "India",
+      "activeUsers": "237"
+    },
+    {
+      "country": "Venezuela",
+      "activeUsers": "230"
+    },
+    {
+      "country": "United Arab Emirates",
+      "activeUsers": "150"
+    },
+    {
+      "country": "Tunisia",
+      "activeUsers": "149"
+    },
+    {
+      "country": "Peru",
+      "activeUsers": "144"
+    },
+    {
+      "country": "Indonesia",
+      "activeUsers": "137"
+    },
+    {
+      "country": "Iran",
+      "activeUsers": "129"
+    },
+    {
+      "country": "Philippines",
+      "activeUsers": "127"
+    },
+    {
+      "country": "Ukraine",
+      "activeUsers": "106"
+    },
+    {
+      "country": "Malaysia",
+      "activeUsers": "105"
+    },
+    {
+      "country": "Canada",
+      "activeUsers": "99"
+    },
+    {
+      "country": "Kazakhstan",
+      "activeUsers": "97"
+    },
+    {
+      "country": "Algeria",
+      "activeUsers": "86"
+    },
+    {
+      "country": "Kuwait",
+      "activeUsers": "83"
+    },
+    {
+      "country": "France",
+      "activeUsers": "67"
+    },
+    {
+      "country": "Paraguay",
+      "activeUsers": "63"
+    },
+    {
+      "country": "Saudi Arabia",
+      "activeUsers": "61"
+    },
+    {
+      "country": "Kenya",
+      "activeUsers": "55"
+    },
+    {
+      "country": "Belarus",
+      "activeUsers": "50"
+    },
+    {
+      "country": "Dominican Republic",
+      "activeUsers": "50"
+    },
+    {
+      "country": "Israel",
+      "activeUsers": "48"
+    },
+    {
+      "country": "Bolivia",
+      "activeUsers": "41"
+    },
+    {
+      "country": "Nigeria",
+      "activeUsers": "41"
+    },
+    {
+      "country": "Australia",
+      "activeUsers": "39"
+    },
+    {
+      "country": "Uzbekistan",
+      "activeUsers": "33"
+    },
+    {
+      "country": "Panama",
+      "activeUsers": "32"
+    },
+    {
+      "country": "Bahrain",
+      "activeUsers": "31"
+    },
+    {
+      "country": "Nepal",
+      "activeUsers": "31"
+    },
+    {
+      "country": "Oman",
+      "activeUsers": "31"
+    },
+    {
+      "country": "Thailand",
+      "activeUsers": "29"
+    },
+    {
+      "country": "Netherlands",
+      "activeUsers": "26"
+    },
+    {
+      "country": "Uruguay",
+      "activeUsers": "25"
+    },
+    {
+      "country": "Azerbaijan",
+      "activeUsers": "23"
+    },
+    {
+      "country": "Türkiye",
+      "activeUsers": "22"
+    },
+    {
+      "country": "Albania",
+      "activeUsers": "16"
+    },
+    {
+      "country": "Ireland",
+      "activeUsers": "16"
+    },
+    {
+      "country": "Costa Rica",
+      "activeUsers": "15"
+    },
+    {
+      "country": "Egypt",
+      "activeUsers": "15"
+    },
+    {
+      "country": "El Salvador",
+      "activeUsers": "14"
+    },
+    {
+      "country": "Guatemala",
+      "activeUsers": "14"
+    },
+    {
+      "country": "Senegal",
+      "activeUsers": "14"
+    },
+    {
+      "country": "Taiwan",
+      "activeUsers": "14"
+    },
+    {
+      "country": "Spain",
+      "activeUsers": "13"
+    },
+    {
+      "country": "Italy",
+      "activeUsers": "12"
+    },
+    {
+      "country": "Puerto Rico",
+      "activeUsers": "12"
+    },
+    {
+      "country": "Iraq",
+      "activeUsers": "11"
+    },
+    {
+      "country": "Jamaica",
+      "activeUsers": "10"
+    },
+    {
+      "country": "Cambodia",
+      "activeUsers": "9"
+    },
+    {
+      "country": "Kyrgyzstan",
+      "activeUsers": "9"
+    },
+    {
+      "country": "Lebanon",
+      "activeUsers": "9"
+    },
+    {
+      "country": "Bulgaria",
+      "activeUsers": "8"
+    },
+    {
+      "country": "Austria",
+      "activeUsers": "7"
+    },
+    {
+      "country": "Myanmar (Burma)",
+      "activeUsers": "7"
+    },
+    {
+      "country": "New Zealand",
+      "activeUsers": "7"
+    },
+    {
+      "country": "Finland",
+      "activeUsers": "6"
+    },
+    {
+      "country": "Qatar",
+      "activeUsers": "6"
+    },
+    {
+      "country": "Serbia",
+      "activeUsers": "6"
+    },
+    {
+      "country": "Switzerland",
+      "activeUsers": "6"
+    },
+    {
+      "country": "Brunei",
+      "activeUsers": "5"
+    },
+    {
+      "country": "Georgia",
+      "activeUsers": "5"
+    },
+    {
+      "country": "Haiti",
+      "activeUsers": "5"
+    },
+    {
+      "country": "Mali",
+      "activeUsers": "5"
+    },
+    {
+      "country": "Armenia",
+      "activeUsers": "4"
+    },
+    {
+      "country": "Belgium",
+      "activeUsers": "4"
+    },
+    {
+      "country": "Bosnia & Herzegovina",
+      "activeUsers": "4"
+    },
+    {
+      "country": "Côte d’Ivoire",
+      "activeUsers": "4"
+    },
+    {
+      "country": "Honduras",
+      "activeUsers": "4"
+    },
+    {
+      "country": "Hungary",
+      "activeUsers": "4"
+    },
+    {
+      "country": "Laos",
+      "activeUsers": "4"
+    },
+    {
+      "country": "North Macedonia",
+      "activeUsers": "4"
+    },
+    {
+      "country": "Sri Lanka",
+      "activeUsers": "4"
+    },
+    {
+      "country": "Botswana",
+      "activeUsers": "3"
+    },
+    {
+      "country": "Greece",
+      "activeUsers": "3"
+    },
+    {
+      "country": "Guyana",
+      "activeUsers": "3"
+    },
+    {
+      "country": "Kosovo",
+      "activeUsers": "3"
+    },
+    {
+      "country": "Mongolia",
+      "activeUsers": "3"
+    },
+    {
+      "country": "Portugal",
+      "activeUsers": "3"
+    },
+    {
+      "country": "Togo",
+      "activeUsers": "3"
+    },
+    {
+      "country": "Western Sahara",
+      "activeUsers": "3"
+    },
+    {
+      "country": "Angola",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Barbados",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Congo - Brazzaville",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Czechia",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Ethiopia",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Guam",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Jordan",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Mauritius",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Moldova",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Nicaragua",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Palestine",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Romania",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Sierra Leone",
+      "activeUsers": "2"
+    },
+    {
+      "country": "Cuba",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Cyprus",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Denmark",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Gabon",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Libya",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Malta",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Micronesia",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Poland",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Slovakia",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Suriname",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Sweden",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Syria",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Turkmenistan",
+      "activeUsers": "1"
+    },
+    {
+      "country": "U.S. Outlying Islands",
+      "activeUsers": "1"
+    },
+    {
+      "country": "Zambia",
+      "activeUsers": "1"
+    }
+  ],
+  "totals": {
+    "activeUsers": 34296
+  },
+  "taken_at": "2026-12-07T04:06:28.086Z"
+}

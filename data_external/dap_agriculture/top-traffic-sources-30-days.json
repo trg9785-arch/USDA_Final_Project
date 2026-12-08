@@ -1,0 +1,147 @@
+{
+  "name": "top-traffic-sources-30-days",
+  "agency": "agriculture",
+  "sampling": [],
+  "query": {
+    "limit": "20",
+    "metrics": [
+      {
+        "name": "sessions"
+      }
+    ],
+    "orderBys": [
+      {
+        "desc": true,
+        "metric": {
+          "metricName": "sessions"
+        }
+      }
+    ],
+    "dateRanges": [
+      {
+        "endDate": "yesterday",
+        "startDate": "30daysAgo"
+      }
+    ],
+    "dimensions": [
+      {
+        "name": "sessionDefaultChannelGroup"
+      },
+      {
+        "name": "sessionSourceMedium"
+      }
+    ],
+    "property": "properties/395461442",
+    "ids": "395461442"
+  },
+  "meta": {
+    "name": "Top Traffic Sources (30 Days)",
+    "description": "Top 20 traffic sources for the last 30 days, measured by visits, for all sites."
+  },
+  "data": [
+    {
+      "session_default_channel_group": "Direct",
+      "session_source_medium": "(direct) / (none)",
+      "visits": "23791985"
+    },
+    {
+      "session_default_channel_group": "Organic Search",
+      "session_source_medium": "google / organic",
+      "visits": "3926666"
+    },
+    {
+      "session_default_channel_group": "Organic Search",
+      "session_source_medium": "bing / organic",
+      "visits": "519124"
+    },
+    {
+      "session_default_channel_group": "AI Assistant",
+      "session_source_medium": "chatgpt.com / ai-assistant",
+      "visits": "216325"
+    },
+    {
+      "session_default_channel_group": "Email",
+      "session_source_medium": "govdelivery / email",
+      "visits": "149793"
+    },
+    {
+      "session_default_channel_group": "Referral",
+      "session_source_medium": "aocr.org / referral",
+      "visits": "110150"
+    },
+    {
+      "session_default_channel_group": "Organic Search",
+      "session_source_medium": "duckduckgo / organic",
+      "visits": "97907"
+    },
+    {
+      "session_default_channel_group": "Unassigned",
+      "session_source_medium": "(not set)",
+      "visits": "95793"
+    },
+    {
+      "session_default_channel_group": "Organic Search",
+      "session_source_medium": "yahoo / organic",
+      "visits": "84238"
+    },
+    {
+      "session_default_channel_group": "Paid Social",
+      "session_source_medium": "facebook / paid-social",
+      "visits": "80750"
+    },
+    {
+      "session_default_channel_group": "Paid Search",
+      "session_source_medium": "google / cpc",
+      "visits": "73159"
+    },
+    {
+      "session_default_channel_group": "Organic Social",
+      "session_source_medium": "facebook.com / referral",
+      "visits": "68906"
+    },
+    {
+      "session_default_channel_group": "Organic Social",
+      "session_source_medium": "gd / social",
+      "visits": "53797"
+    },
+    {
+      "session_default_channel_group": "Referral",
+      "session_source_medium": "teams.public.onecdn.static.microsoft / referral",
+      "visits": "51766"
+    },
+    {
+      "session_default_channel_group": "Email",
+      "session_source_medium": "marketingcloud / email",
+      "visits": "44424"
+    },
+    {
+      "session_default_channel_group": "Referral",
+      "session_source_medium": "usa.gov / referral",
+      "visits": "35270"
+    },
+    {
+      "session_default_channel_group": "Referral",
+      "session_source_medium": "usdagcc.sharepoint.com / referral",
+      "visits": "30709"
+    },
+    {
+      "session_default_channel_group": "Referral",
+      "session_source_medium": "classroom.google.com / referral",
+      "visits": "26678"
+    },
+    {
+      "session_default_channel_group": "Organic Social",
+      "session_source_medium": "lm.facebook.com / referral",
+      "visits": "24179"
+    },
+    {
+      "session_default_channel_group": "Referral",
+      "session_source_medium": "search.usa.gov / referral",
+      "visits": "22292"
+    }
+  ],
+  "totals": {
+    "visits": 29503911
+  },
+  "taken_at": "2026-12-06T16:14:23.976Z"
+}
