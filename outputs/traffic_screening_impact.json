@@ -1,0 +1,358 @@
+{
+  "conservative": {
+    "overall_active": {
+      "active_records": 35903,
+      "sessions": 15196103,
+      "engaged_sessions": 5804479,
+      "engagement_rate": 0.38197154888987,
+      "bounce_rate": 0.6180284511101299
+    },
+    "unflagged_active": {
+      "active_records": 35839,
+      "sessions": 11660499,
+      "engaged_sessions": 5098622,
+      "engagement_rate": 0.4372559013126282,
+      "bounce_rate": 0.5627440986873717
+    },
+    "flagged_active": {
+      "active_records": 64,
+      "sessions": 3535604,
+      "engaged_sessions": 705857,
+      "engagement_rate": 0.19964255046662466,
+      "bounce_rate": 0.8003574495333754
+    },
+    "if_flagged_active": {
+      "active_records": 1078,
+      "sessions": 9656425,
+      "engaged_sessions": 3032676,
+      "engagement_rate": 0.3140578423174208,
+      "bounce_rate": 0.6859421576825793
+    },
+    "by_content_area": [
+      {
+        "content_area": "Grants and Loans",
+        "scope_status": "scoped",
+        "raw_records": 1563,
+        "flagged_records": 0,
+        "raw_sessions": 375691,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.7522698174829847,
+        "screened_engagement_rate": 0.7522698174829847,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Homepage",
+        "scope_status": "scoped",
+        "raw_records": 20399,
+        "flagged_records": 0,
+        "raw_sessions": 5579781,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.5625172385797937,
+        "screened_engagement_rate": 0.5625172385797937,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Press Releases",
+        "scope_status": "scoped",
+        "raw_records": 5175,
+        "flagged_records": 0,
+        "raw_sessions": 492373,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.4971759215066626,
+        "screened_engagement_rate": 0.4971759215066626,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Product of USA",
+        "scope_status": "scoped",
+        "raw_records": 383,
+        "flagged_records": 0,
+        "raw_sessions": 22116,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.5146952432627961,
+        "screened_engagement_rate": 0.5146952432627961,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Radio",
+        "scope_status": "scoped",
+        "raw_records": 8255,
+        "flagged_records": 64,
+        "raw_sessions": 8715808,
+        "flagged_sessions": 3535604,
+        "flagged_session_share": 0.4056541860490731,
+        "raw_engagement_rate": 0.2432789937547959,
+        "screened_engagement_rate": 0.2730618330861101,
+        "engagement_delta_pp": 2.9782839331314204
+      },
+      {
+        "content_area": "Veterans",
+        "scope_status": "scoped",
+        "raw_records": 128,
+        "flagged_records": 0,
+        "raw_sessions": 10334,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.6370234178440101,
+        "screened_engagement_rate": 0.6370234178440101,
+        "engagement_delta_pp": 0.0
+      }
+    ]
+  },
+  "baseline": {
+    "overall_active": {
+      "active_records": 35903,
+      "sessions": 15196103,
+      "engaged_sessions": 5804479,
+      "engagement_rate": 0.38197154888987,
+      "bounce_rate": 0.6180284511101299
+    },
+    "unflagged_active": {
+      "active_records": 35788,
+      "sessions": 10914732,
+      "engaged_sessions": 4845425,
+      "engagement_rate": 0.44393439985516825,
+      "bounce_rate": 0.5560656001448318
+    },
+    "flagged_active": {
+      "active_records": 115,
+      "sessions": 4281371,
+      "engaged_sessions": 959054,
+      "engagement_rate": 0.2240062820998227,
+      "bounce_rate": 0.7759937179001772
+    },
+    "if_flagged_active": {
+      "active_records": 1078,
+      "sessions": 9656425,
+      "engaged_sessions": 3032676,
+      "engagement_rate": 0.3140578423174208,
+      "bounce_rate": 0.6859421576825793
+    },
+    "by_content_area": [
+      {
+        "content_area": "Grants and Loans",
+        "scope_status": "scoped",
+        "raw_records": 1563,
+        "flagged_records": 0,
+        "raw_sessions": 375691,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.7522698174829847,
+        "screened_engagement_rate": 0.7522698174829847,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Homepage",
+        "scope_status": "scoped",
+        "raw_records": 20399,
+        "flagged_records": 0,
+        "raw_sessions": 5579781,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.5625172385797937,
+        "screened_engagement_rate": 0.5625172385797937,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Press Releases",
+        "scope_status": "scoped",
+        "raw_records": 5175,
+        "flagged_records": 5,
+        "raw_sessions": 492373,
+        "flagged_sessions": 13378,
+        "flagged_session_share": 0.02717045816890853,
+        "raw_engagement_rate": 0.4971759215066626,
+        "screened_engagement_rate": 0.5078424618211046,
+        "engagement_delta_pp": 1.0666540314441975
+      },
+      {
+        "content_area": "Product of USA",
+        "scope_status": "scoped",
+        "raw_records": 383,
+        "flagged_records": 0,
+        "raw_sessions": 22116,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.5146952432627961,
+        "screened_engagement_rate": 0.5146952432627961,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Radio",
+        "scope_status": "scoped",
+        "raw_records": 8255,
+        "flagged_records": 110,
+        "raw_sessions": 8715808,
+        "flagged_sessions": 4267993,
+        "flagged_session_share": 0.4896841463235537,
+        "raw_engagement_rate": 0.2432789937547959,
+        "screened_engagement_rate": 0.26144545130586594,
+        "engagement_delta_pp": 1.8166457551070048
+      },
+      {
+        "content_area": "Veterans",
+        "scope_status": "scoped",
+        "raw_records": 128,
+        "flagged_records": 0,
+        "raw_sessions": 10334,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.6370234178440101,
+        "screened_engagement_rate": 0.6370234178440101,
+        "engagement_delta_pp": 0.0
+      }
+    ]
+  },
+  "sensitive": {
+    "overall_active": {
+      "active_records": 35903,
+      "sessions": 15196103,
+      "engaged_sessions": 5804479,
+      "engagement_rate": 0.38197154888987,
+      "bounce_rate": 0.6180284511101299
+    },
+    "unflagged_active": {
+      "active_records": 35230,
+      "sessions": 8854555,
+      "engaged_sessions": 4706334,
+      "engagement_rate": 0.5315155871751883,
+      "bounce_rate": 0.4684844128248117
+    },
+    "flagged_active": {
+      "active_records": 673,
+      "sessions": 6341548,
+      "engaged_sessions": 1098145,
+      "engagement_rate": 0.17316670945327545,
+      "bounce_rate": 0.8268332905467246
+    },
+    "if_flagged_active": {
+      "active_records": 1078,
+      "sessions": 9656425,
+      "engaged_sessions": 3032676,
+      "engagement_rate": 0.3140578423174208,
+      "bounce_rate": 0.6859421576825793
+    },
+    "by_content_area": [
+      {
+        "content_area": "Grants and Loans",
+        "scope_status": "scoped",
+        "raw_records": 1563,
+        "flagged_records": 0,
+        "raw_sessions": 375691,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.7522698174829847,
+        "screened_engagement_rate": 0.7522698174829847,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Homepage",
+        "scope_status": "scoped",
+        "raw_records": 20399,
+        "flagged_records": 310,
+        "raw_sessions": 5579781,
+        "flagged_sessions": 98373,
+        "flagged_session_share": 0.017630261832856882,
+        "raw_engagement_rate": 0.5625172385797937,
+        "screened_engagement_rate": 0.5718475982813175,
+        "engagement_delta_pp": 0.9330359701523738
+      },
+      {
+        "content_area": "Press Releases",
+        "scope_status": "scoped",
+        "raw_records": 5175,
+        "flagged_records": 29,
+        "raw_sessions": 492373,
+        "flagged_sessions": 24743,
+        "flagged_session_share": 0.050252552434841065,
+        "raw_engagement_rate": 0.4971759215066626,
+        "screened_engagement_rate": 0.5177426597951372,
+        "engagement_delta_pp": 2.056673828847461
+      },
+      {
+        "content_area": "Product of USA",
+        "scope_status": "scoped",
+        "raw_records": 383,
+        "flagged_records": 0,
+        "raw_sessions": 22116,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.5146952432627961,
+        "screened_engagement_rate": 0.5146952432627961,
+        "engagement_delta_pp": 0.0
+      },
+      {
+        "content_area": "Radio",
+        "scope_status": "scoped",
+        "raw_records": 8255,
+        "flagged_records": 334,
+        "raw_sessions": 8715808,
+        "flagged_sessions": 6218432,
+        "flagged_session_share": 0.7134659230676031,
+        "raw_engagement_rate": 0.2432789937547959,
+        "screened_engagement_rate": 0.41207451340927437,
+        "engagement_delta_pp": 16.87955196544785
+      },
+      {
+        "content_area": "Veterans",
+        "scope_status": "scoped",
+        "raw_records": 128,
+        "flagged_records": 0,
+        "raw_sessions": 10334,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.6370234178440101,
+        "screened_engagement_rate": 0.6370234178440101,
+        "engagement_delta_pp": 0.0
+      }
+    ]
+  },
+  "supplementary_disaster_baseline": {
+    "overall_active": {
+      "active_records": 727,
+      "sessions": 22315,
+      "engaged_sessions": 18089,
+      "engagement_rate": 0.8106206587497199,
+      "bounce_rate": 0.1893793412502801
+    },
+    "unflagged_active": {
+      "active_records": 727,
+      "sessions": 22315,
+      "engaged_sessions": 18089,
+      "engagement_rate": 0.8106206587497199,
+      "bounce_rate": 0.1893793412502801
+    },
+    "flagged_active": {
+      "active_records": 0,
+      "sessions": 0,
+      "engaged_sessions": 0,
+      "engagement_rate": null,
+      "bounce_rate": null
+    },
+    "if_flagged_active": {
+      "active_records": 0,
+      "sessions": 0,
+      "engaged_sessions": 0,
+      "engagement_rate": null,
+      "bounce_rate": null
+    },
+    "by_content_area": [
+      {
+        "content_area": "Disaster Resources",
+        "scope_status": "supplementary",
+        "raw_records": 727,
+        "flagged_records": 0,
+        "raw_sessions": 22315,
+        "flagged_sessions": 0,
+        "flagged_session_share": 0.0,
+        "raw_engagement_rate": 0.8106206587497199,
+        "screened_engagement_rate": 0.8106206587497199,
+        "engagement_delta_pp": 0.0
+      }
+    ]
+  }
+}
